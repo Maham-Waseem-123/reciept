@@ -1,0 +1,5 @@
+{
+  "name": "Interactive 3D Cloth Receipt",
+  "description": "A 3D paper receipt with custom cloth simulation (Verlet integration) that you can grab and drag.",
+  "requestFramePermissions": []
+}
